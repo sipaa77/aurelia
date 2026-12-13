@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurelia — koleksi aksesoris cantik, kalung, cincin, gelang, dan anting untuk setiap momen.">
+  <title>Aurelia | Aksesoris yang Bercerita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Analytics measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-53S1TF3NM6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-53S1TF3NM6');
+  </script>
+</head>
+<body>
+  <div class="announcement">✨ Sentuhan kecil, pesona yang besar — gratis ongkir untuk pembelian tertentu</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> aurelia</a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a><a href="#koleksi">Koleksi</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+    </nav>
+    <button class="cart-button" id="cart-open" aria-label="Buka keranjang">Keranjang <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR EVERYDAY SPARKLE</p>
+        <h1>Aksesoris kecil,<br><span>pesona tak terbatas.</span></h1>
+        <p class="hero-desc">Temukan detail cantik yang membuat setiap harimu terasa istimewa. Dirancang untuk menemani cerita dan gaya unikmu.</p>
+        <a class="button button-dark" href="#koleksi">Jelajahi koleksi <span>↗</span></a>
+        <div class="hero-note"><span class="tiny-star">✧</span> Dibuat untuk kamu yang bersinar dengan caramu sendiri.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi aksesoris emas">
+        <div class="sun-disc"></div>
+        <div class="hero-card">
+          <svg viewBox="0 0 420 430" role="img" aria-label="Ilustrasi kalung dan liontin">
+            <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e6a5"/><stop offset=".48" stop-color="#c99a43"/><stop offset="1" stop-color="#f4d77c"/></linearGradient></defs>
+            <path d="M65 42 C100 190 145 250 210 260 C275 250 320 190 355 42" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+            <path d="M190 255 L210 280 L230 255" fill="none" stroke="#c99a43" stroke-width="4"/>
+            <circle cx="210" cy="315" r="48" fill="url(#gold)" stroke="#b88a37" stroke-width="2"/>
+            <circle cx="210" cy="315" r="34" fill="#fff4d7" stroke="#d2aa58" stroke-width="3"/>
+            <path d="M210 287 L219 307 L241 309 L224 323 L229 345 L210 333 L191 345 L196 323 L179 309 L201 307 Z" fill="#d5ae60"/>
+            <g fill="#d7ad60"><circle cx="95" cy="120" r="3"/><circle cx="325" cy="135" r="3"/><circle cx="125" cy="210" r="2.5"/><circle cx="290" cy="220" r="2.5"/></g>
+          </svg>
+        </div>
+        <div class="floating-tag">A little<br>luxury ♡</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✧</span><strong>Desain timeless</strong><small>Gaya yang selalu cocok</small></div>
+      <div><span>♡</span><strong>Harga bersahabat</strong><small>Cantik tanpa berlebihan</small></div>
+      <div><span>✦</span><strong>Packaging manis</strong><small>Siap jadi hadiah</small></div>
+    </section>
+
+    <section class="collection section" id="koleksi">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LITTLE TREASURES</p><h2>Koleksi pilihan</h2></div>
+        <p>Lengkapi penampilanmu dengan<br>favorit yang penuh karakter.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter produk">
+        <button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="kalung">Kalung</button><button class="filter" data-filter="cincin">Cincin</button><button class="filter" data-filter="gelang">Gelang</button><button class="filter" data-filter="anting">Anting</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="quote-banner" id="tentang">
+      <span class="quote-star">✧</span><p>“Keindahan bukan tentang menjadi sempurna,<br>tetapi tentang menemukan detail yang terasa seperti dirimu.”</p><small>— LUNA CHARM</small>
+    </section>
+
+    <section class="newsletter section" id="kontak">
+      <div><p class="eyebrow">LET'S STAY IN TOUCH</p><h2>Jangan lewatkan<br><span>kilau terbaru.</span></h2><p>Ikuti kabar koleksi baru dan inspirasi gaya dari Aurelia.</p></div>
+      <form id="newsletter-form"><label for="email">Alamat email kamu</label><div class="email-row"><input id="email" type="email" placeholder="nama@email.com" required><button class="button button-dark" type="submit">Daftar ↗</button></div><small id="newsletter-message">Dengan mendaftar, kamu setuju menerima kabar dari kami.</small></form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> aurelia</a><p>Made with love and a little sparkle ♡</p><span>© <span id="year"></span> Aurelia</span></footer>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="cart-head"><h2>Keranjangmu ♡</h2><button id="cart-close" aria-label="Tutup keranjang">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Keranjang masih kosong. Yuk, temukan favoritmu!</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">Rp0</strong></div><button class="button button-dark checkout" id="checkout">Lanjut pesan via WhatsApp ↗</button><small>Biaya pengiriman dihitung saat konfirmasi.</small></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
